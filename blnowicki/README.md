@@ -1,18 +1,23 @@
+
 # Bella Nowicki - Engineering Portfolio
 
 ## About Me
 
-I am an Electrical and Computer Engineering student
-at Seattle Pacific University, also pursuing a
-Bachelor of Arts in Honors Liberal Arts.
+I am a student at Seattle Pacific University pursuing
+a Bachelor of Science in Electrical Engineering,
+a Bachelor of Science in Computer Engineering,
+and a Bachelor of Arts in Honors Liberal Arts.
 
 Throughout my education, I have gained hands-on
 experience in electrical circuit design, printed
 circuit board design, circuit analysis, power
-electronics, and embedded systems.
+electronics, programming, and embedded systems.
 
 I enjoy applying my technical knowledge to engineering
 projects and developing solutions to complex problems.
+
+I have also completed the SOLIDWORKS Electrical
+Design Associate certification.
 
 
 ## Education
@@ -38,6 +43,9 @@ Seattle, Washington
 - Power Systems
 - Electricity and Magnetism I and II
 - Data Structures I and II
+- Programming Languages
+- Control Systems
+- Operating Systems
 
 
 ## Skills and Qualifications
@@ -63,13 +71,28 @@ Seattle, Washington
 - Adjustable Power Supply Design
 - Power Conversion
 
-### Programming and Hardware
+### Programming Languages
 
 - C++
+- Go
+- Scheme
+- Ada
+
+### Hardware and Embedded Systems
+
 - Arduino Mega
 - Raspberry Pi Pico
 - Microcontroller Integration
 - Hardware Troubleshooting
+- Power Distribution
+- Sensor Integration
+
+### Software Development Tools
+
+- Git
+- GitHub
+- Visual Studio Code
+- Visual Studio
 
 ### Professional Skills
 
@@ -84,7 +107,85 @@ Seattle, Washington
 
 ## Engineering Projects
 
-### Project 1: Dual Adjustable Power Supply PCB
+### Project 1: Senior Design - Sign Flagger Rover
+
+#### Project Overview
+
+A multidisciplinary senior design project focused
+on developing a remote-controlled rover for
+construction flagging applications.
+
+The rover utilizes a four-degree-of-freedom
+robotic arm that holds an LED sign capable
+of switching between STOP and SLOW.
+
+#### Overall Senior Design Project
+
+![Senior Design Project Drawing](images/senior-design.png)
+
+#### My Contributions
+
+My primary responsibility was designing the
+printed circuit board for the rover's electrical
+system using Altium Designer.
+
+I designed two iterations of the PCB, incorporating
+microcontrollers, voltage regulators, power
+distribution, and connections for the electrical
+components.
+
+I was also responsible for ordering, assembling,
+and soldering the PCB while collaborating with
+other engineering students to integrate the
+electrical and mechanical systems.
+
+#### Printed Circuit Board Design
+
+**3D PCB Model in Altium Designer**
+
+![3D PCB Model](images/senior-pcb-3d.png)
+
+**Two-Layer PCB Layout and Trace Routing**
+
+![PCB Routing](images/senior-pcb-routing.png)
+
+#### Technical Responsibilities
+
+- Electrical schematic design
+- Two-layer PCB design and routing
+- Electrical component and footprint selection
+- Power distribution and voltage regulation
+- Microcontroller integration
+- PCB assembly and soldering
+- Electrical troubleshooting
+- Multidisciplinary team collaboration
+
+#### Skills Developed
+
+This project strengthened my understanding of PCB
+design, component placement, trace routing, power
+distribution, and embedded systems.
+
+It also provided experience making design revisions,
+troubleshooting electrical hardware, and collaborating
+with a multidisciplinary engineering team.
+
+#### Skills and Tools
+
+- Altium Designer
+- PCB Design
+- PCB Routing
+- Arduino Mega
+- Raspberry Pi Pico
+- Robotics
+- Embedded Systems
+- Soldering
+
+
+---
+
+
+### Project 2: Dual Adjustable Power Supply PCB
 
 #### Project Overview
 
@@ -98,9 +199,22 @@ fabricated and assembled.
 
 #### Project Images
 
+**Fabricated and Assembled PCB**
+
 ![Assembled Adjustable Power Supply PCB](images/adjustable-power-supply.jpg)
 
+**PCB Layout in Altium Designer**
+
 ![Adjustable Power Supply PCB Layout](images/adjustable-layout.png)
+
+#### Design Process
+
+The design process involved developing the electrical
+schematic, selecting electrical components, creating
+the PCB layout, and routing the electrical connections.
+
+Once the PCB was fabricated, the electrical components
+were soldered onto the board.
 
 #### Technical Responsibilities
 
@@ -118,6 +232,9 @@ adjustable power supplies, voltage regulation,
 electrical schematic design, and printed circuit
 board design.
 
+It also provided hands-on experience transitioning
+from an electrical design to physical hardware.
+
 #### Skills and Tools
 
 - Altium Designer
@@ -131,7 +248,7 @@ board design.
 ---
 
 
-### Project 2: AC-DC/Buck/Flyback PCB
+### Project 3: AC-DC/Buck/Flyback PCB
 
 #### Project Overview
 
@@ -140,15 +257,19 @@ AC-DC conversion, a buck converter, and a
 flyback converter.
 
 The project focused on converting AC wall power
-into DC power and exploring different methods of
-electrical power conversion.
+into DC power and exploring different methods
+of electrical power conversion.
 
 Almost all electrical components used in the
 PCB design were surface-mount components.
 
 #### Project Images
 
+**Power Conversion PCB**
+
 ![AC-DC Buck Flyback PCB](images/acdc-buck-flyback.jpg)
+
+**Power Conversion PCB Layout**
 
 ![AC-DC Buck Flyback PCB Layout](images/acdc-layout.png)
 
@@ -163,6 +284,17 @@ PCB design were surface-mount components.
 - Flyback Converter: Utilizes switching and
   magnetic energy storage to convert electrical
   power.
+
+#### Design Process
+
+The design process involved developing electrical
+schematics for the power conversion circuits,
+selecting electrical components, and arranging
+the components within the PCB layout.
+
+Working primarily with surface-mount components
+provided experience with smaller component footprints,
+component placement, and PCB routing constraints.
 
 #### Technical Responsibilities
 
@@ -234,21 +366,33 @@ problem-solving, and time management skills.
 
 **Organization:** Dassault Systèmes
 
-**Status:** In Progress
+**Status:** Completed
 
-I am pursuing this certification to expand my
-knowledge of electrical design software and
-strengthen my professional engineering skills.
+I completed the SOLIDWORKS Electrical Design
+Associate certification to expand my knowledge
+of electrical design software and strengthen
+my professional engineering skills.
 
-### Learning Objectives
+This certification complements my previous
+experience using Altium Designer by expanding
+my knowledge of electrical schematic design,
+electrical project management, and three-dimensional
+electrical routing.
 
-- Develop proficiency in SOLIDWORKS Electrical.
-- Create and modify electrical schematics.
-- Work with electrical symbols and manufacturer parts.
-- Understand wires, terminals, and connectors.
-- Manage electrical projects and component libraries.
-- Develop three-dimensional electrical routing skills.
-- Understand electrical design documentation.
+### Skills Developed
+
+- SOLIDWORKS Electrical Schematic
+- Electrical schematic design
+- Electrical symbols and manufacturer parts
+- Wires, terminals, and connectors
+- Electrical project management
+- Component library management
+- Three-dimensional electrical routing
+- Electrical design documentation
+
+### Official Certificate
+
+[View Official Certificate](documents/certification.pdf)
 
 [Official Certification Information](https://www.solidworks.com/certifications/electrical-cswa-electrical)
 
@@ -270,20 +414,21 @@ strengthen my professional engineering skills.
 ## Website Development
 
 This portfolio was developed using HTML and CSS
-in Visual Studio Code and is intended to be hosted
-using GitHub Pages.
+in Visual Studio Code and is designed for hosting
+through GitHub Pages.
 
 The portfolio uses a minimalist black-and-white
 design to highlight engineering projects,
-technical skills, education, and professional
-experience.
+technical skills, education, professional
+experience, and certifications.
 
 
 ## Contact Information
 
 **Bella Nowicki**
 
-Electrical and Computer Engineering Student
+Electrical Engineering, Computer Engineering,
+and Honors Liberal Arts Student
 
 Seattle Pacific University
 
@@ -291,6 +436,6 @@ Seattle, Washington
 
 **Email:** nowickib@spu.edu
 
-**GitHub:** https://github.com/blnowicki
+**GitHub:** [blnowicki](https://github.com/blnowicki)
 
 **LinkedIn:** [Bella Nowicki](https://www.linkedin.com/in/bella-nowicki/)

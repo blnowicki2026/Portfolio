@@ -184,7 +184,7 @@ li {
 
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
     align-items: stretch;
 }
@@ -243,7 +243,7 @@ li {
 
 .image-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
     margin: 25px 0;
 }
@@ -257,6 +257,7 @@ figure {
 }
 
 figure img {
+    display: block;
     width: 100%;
     max-height: 450px;
     object-fit: contain;
@@ -267,7 +268,7 @@ figure img {
 }
 
 .image-grid img {
-    height: 300px;
+    height: 350px;
 }
 
 figcaption {
@@ -275,6 +276,21 @@ figcaption {
     font-size: 13px;
     color: #666666;
     margin-top: 8px;
+}
+
+
+/* Senior Design Overview Drawing */
+
+.overview-image {
+    max-width: 850px;
+    margin: 25px auto;
+}
+
+.overview-image img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
 }
 
 
@@ -312,6 +328,25 @@ figcaption {
 
 #certifications .card {
     background-color: #fafafa;
+}
+
+
+/* Certificate PDF Display */
+
+.certificate-display {
+    display: block;
+    width: 100%;
+    height: 650px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    margin: 20px 0;
+    background-color: #ffffff;
+}
+
+.certificate-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
 
@@ -438,6 +473,38 @@ footer p {
 
     .project h3 {
         font-size: 24px;
+    }
+
+    .certificate-display {
+        height: 400px;
+    }
+
+}
+
+
+/* Smaller Mobile Devices */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header h2 {
+        font-size: 18px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .project {
+        padding: 15px;
+    }
+
+    .button {
+        padding: 10px 16px;
+        font-size: 14px;
     }
 
 }
