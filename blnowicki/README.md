@@ -292,3 +292,5 @@ Seattle, Washington
 **Email:** nowickib@spu.edu
 
 **GitHub:** https://github.com/blnowicki
+
+**LinkedIn:** [Bella Nowicki](https://www.linkedin.com/in/bella-nowicki/)
