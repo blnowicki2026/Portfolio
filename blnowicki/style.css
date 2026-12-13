@@ -1,0 +1,443 @@
+
+/* General Website Appearance */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+    line-height: 1.7;
+}
+
+
+/* Navigation Bar */
+
+nav {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+/* Introduction Header */
+
+header {
+    background-color: #ffffff;
+    color: #111111;
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 1px solid #cccccc;
+}
+
+header h1 {
+    font-size: 56px;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+header h2 {
+    font-size: 26px;
+    font-weight: normal;
+    color: #333333;
+    margin: 10px 0;
+}
+
+header p {
+    font-size: 17px;
+    color: #555555;
+    margin: 5px 0;
+}
+
+header .subtitle {
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.header-buttons {
+    margin-top: 25px;
+}
+
+
+/* Profile Picture */
+
+.profile-image {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 1px solid #cccccc;
+}
+
+
+/* Main Content */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 40px;
+}
+
+section {
+    margin: 20px 0;
+    padding: 35px 0;
+    border-bottom: 1px solid #cccccc;
+    scroll-margin-top: 25px;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #111111;
+}
+
+h3 {
+    font-size: 23px;
+    color: #111111;
+}
+
+h4 {
+    font-size: 18px;
+    color: #111111;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #333333;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #666666;
+    font-weight: bold;
+}
+
+.date {
+    color: #666666;
+    font-style: italic;
+}
+
+
+/* Education */
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.course-grid ul {
+    margin-top: 0;
+}
+
+
+/* Skills and Information Cards */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 25px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card:hover {
+    border-color: #777777;
+}
+
+
+/* Engineering Projects */
+
+.project {
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 35px;
+    margin-bottom: 35px;
+}
+
+.project h3 {
+    font-size: 28px;
+    margin-top: 5px;
+    margin-bottom: 25px;
+}
+
+.project h4 {
+    margin-top: 30px;
+}
+
+.project .subtitle {
+    margin-top: 0;
+}
+
+.subproject {
+    border-top: 1px solid #cccccc;
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+.subproject h4:first-child {
+    font-size: 22px;
+}
+
+
+/* Project Images */
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 25px 0;
+}
+
+figure {
+    margin: 20px 0;
+}
+
+.image-grid figure {
+    margin: 0;
+}
+
+figure img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    background-color: #f5f5f5;
+    border: 1px solid #dddddd;
+    border-radius: 3px;
+    padding: 10px;
+}
+
+.image-grid img {
+    height: 300px;
+}
+
+figcaption {
+    text-align: center;
+    font-size: 13px;
+    color: #666666;
+    margin-top: 8px;
+}
+
+
+/* Technical Skill Tags */
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.tags span {
+    background-color: #f5f5f5;
+    color: #333333;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+
+/* Work Experience */
+
+#experience h3 {
+    margin-bottom: 5px;
+}
+
+#experience p {
+    margin-top: 5px;
+}
+
+
+/* Certifications */
+
+#certifications .card {
+    background-color: #fafafa;
+}
+
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid #000000;
+    padding: 12px 24px;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 15px;
+    margin: 10px 5px 0 0;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.button-outline {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.button-outline:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+
+/* Links */
+
+a {
+    color: #111111;
+}
+
+a:hover {
+    color: #666666;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+
+/* Mobile and Tablet Layout */
+
+@media (max-width: 800px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    header {
+        padding: 50px 20px;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    header h2 {
+        font-size: 20px;
+    }
+
+    .profile-image {
+        width: 140px;
+        height: 140px;
+    }
+
+    main {
+        padding: 15px 20px;
+    }
+
+    section {
+        padding: 25px 0;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .image-grid img {
+        height: auto;
+    }
+
+    .project {
+        padding: 20px;
+    }
+
+    .project h3 {
+        font-size: 24px;
+    }
+
+}
